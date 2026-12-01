@@ -14,6 +14,11 @@ jobs:
       actions: read
       contents: read
 
+    strategy:
+      fail-fast: false
+      matrix:
+        languages: ['javascript', 'rust']
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v2
